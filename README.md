@@ -2,7 +2,7 @@
 
 **Prospective PhD Researcher | Computational Neuroscience | Spiking Neural Networks | Neuromorphic Computing**
 
-M.Sc. (Hons.) Biophysics graduate working at the intersection of computational neuroscience, neuromorphic computing and biologically inspired learning systems.
+M.Sc. (Hons.) Biophysics graduate working at the intersection of computational neuroscience, neuromorphic computing and machine learning.
 
 ### Research Focus
 
